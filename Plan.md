@@ -23,7 +23,7 @@ EE 7 is currently scheduled to release in 2013 Q2 (can be as late as 2013-06-30)
 <td>Feature Complete, Soft Code Freeze</td>
 </tr>
 <tr>
-<td>M4</td><td>2013-10 -- 2013-11</td><td>bug fixes</td><td>GA</td>
+<td>M4</td><td>2013-10 -- 2013-11</td><td>continue bug fixes</td><td>GA</td>
 </tr>
 </table>
 
