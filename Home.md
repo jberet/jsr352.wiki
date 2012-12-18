@@ -33,7 +33,8 @@ major tasks:
     * configuration
         * annotation processing
               * xml parsing for job.xml and batch.xml, jaxb?
-              * meta data merging
+              * annotation and xml meta data merging
+              * JSL inheritence merging
               * our product-specific configuration
                   * in EE, part of domain.xml/standalone.xml
                   * in SE, a separate xml file?
