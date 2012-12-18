@@ -39,6 +39,7 @@ major tasks:
                   * in SE, a separate xml file?
     * job execution
         * implement various batch context types
+        * implement various batch listeners
         * checkpoint
         * transaction integration
         * parallel
