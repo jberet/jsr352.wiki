@@ -17,6 +17,7 @@ The following high-level features and components are implemented:
 * resolve inheritance of job and step and detect cyclic inheritance (deferred in spec to next release)
 * overall job execution logic and detect cyclic transition
 * batchlet step execution logic
+* step metrics api
 * flow execution logic
 * split execution logic
 * decision transitioning logic
