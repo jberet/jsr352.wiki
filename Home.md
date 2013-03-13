@@ -5,6 +5,36 @@ goals:
     
 * certain QoS features for EE environment (integration with admin console, cli for easy management of batch jobs)
 
+===============
+Current Status:
+===============
+The following high-level features and components are implemented:
+-----------------------------------------------------------------
+* parse and load job.xml and batch.xml
+* scan annotations to identify batch artifacts
+* injection of batch contexts and batch properties
+* resolve property reference with batch expression language and detect cyclic ref
+* resolve inheritance of job and step and detect cyclic inheritance (deferred in spec to next release)
+* overall job execution logic and detect cyclic transition
+* batchlet step execution logic
+* flow execution logic
+* split execution logic
+* decision transitioning logic
+* initial support for listener invocations
+* unit tests and end-to-end test apps
+* batch api spec project (https://github.com/jboss/jboss-batch-api_spec)
+
+
+High-level TODO:
+----------------
+* implement TCK porting module and run TCK
+* implement chunk-type step execution
+* implement transaction for chunk execution
+* implement partitioned step exectuion
+* implement batch job repository
+* integrtate with CDI
+* integrate into AS8
+
 ===================
 Tentative schedule:
 ===================
