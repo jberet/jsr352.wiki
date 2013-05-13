@@ -28,7 +28,7 @@ The following high-level features and components are implemented:
 
 High-level TODO:
 ----------------
-* implement TCK porting module and run TCK
+* implement TCK porting module and run TCK (all passed)
 * implement chunk-type step execution
 * implement transaction for chunk execution
 * implement partitioned step exectuion
