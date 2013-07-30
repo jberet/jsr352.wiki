@@ -28,13 +28,11 @@ The following high-level features and components are implemented:
 
 High-level TODO:
 ----------------
-* implement TCK porting module and run TCK (all passed)
-* implement chunk-type step execution
-* implement transaction for chunk execution
-* implement partitioned step exectuion
-* implement batch job repository
+* Run CTS batch tests
+* use Stax instead of jaxb for xml binding
 * integrtate with CDI
-* integrate into AS8
+* create SPI to abstract out environment-dependent services
+* integrate into WildFly
 
 ===================
 Tentative schedule:
