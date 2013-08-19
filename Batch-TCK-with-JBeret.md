@@ -4,23 +4,21 @@ https://java.net/projects/jbatch/downloads?field=date&order=desc
 
 ***
 
-2, Follow the steps in TCK instruction guide to install and set up TCK
-
-Edit jsr352-tck.properties file:
-
+2, Follow the steps in TCK instruction guide to install and set up TCK.  Edit jsr352-tck.properties file:
+<pre>
 batch.impl.classes=/Users/cfang/jberet/lib/*  (points to all jars in JBeret standalone distro)
-
 jvm.options=-Xmx1g
+</pre>
 
 Batch TCK defines TCK SPI to allow TCK users to customize how a batch implementation signals the end of a job completion to tests.  There is a default TCK SPI implementation in artifacts/jsr352-tck-SPI.jar.  JBeret also provides its own TCK SPI implementation at https://github.com/jberet/jsr352/tree/master/tck-porting-impl . To use JBeret TCK SPI impl, copy target/tck-porting-impl...jar to tck.install.dir/lib, and it will be picked up by TCK runtime.
 
 ***
 
 3, To run the TCK
-
+<pre>
 cd tck.install.dir
-
 ant
+</pre>
 
 ***
 
@@ -52,3 +50,23 @@ file:///Users/cfang/batch-tck/results/index.html#
 </pre>
 
 ***
+
+6, To debug tests, you just need to add debug options to tck.install.dir/build.xml:
+<pre>
+&lt;!-- add to the top of build.xml --&gt;
+&lt;property environment="env" /&gt;
+&lt;property name="debug.options" value="${env.DEBUG_OPTIONS}" /&gt;
+...
+&lt;!-- add above other jvmarg element inside run target --&gt;
+&lt;jvmarg line="${debug.options}" /&gt;
+</pre>
+
+To enable debugging:
+<pre>
+setenv DEBUG_OPTIONS -agentlib:jdwp=transport=dt_socket,address=localhost:9009,server=y,suspend=y
+</pre>
+
+To disable debugging:
+<pre>
+setenv DEBUG_OPTIONS
+</pre>
