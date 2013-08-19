@@ -21,19 +21,20 @@ file:///Users/cfang/batch-tck/results/index.html#
 
 5, Batch TCK uses TestNG.  You can configure it to run a subset of the tests, filtering by test package, test class, or test method, in artifacts/jsr352-tck-impl-suite.xml.  For example,
 
-<suite name="JSR352 TCK SE" verbose="2">
-        <test name="JSR352 TCK SE">
-      <!--
-      <packages>
-         <package name="com.ibm.jbatch.tck.tests.jslxml" />
-      </packages>
-      -->
-    <classes>
-      <class name="com.ibm.jbatch.tck.tests.jslxml.ExecutionTests">
-        <methods>
-          <include name="testInvokeJobUsingTCCL" />
-        </methods>
-    </class>
-   </classes>
-        </test>
-</suite>
+&lt;suite name="JSR352 TCK SE" verbose="2"&gt;
+        &lt;test name="JSR352 TCK SE"&gt;
+      &lt;!--
+      &lt;packages&gt;
+         &lt;package name="com.ibm.jbatch.tck.tests.jslxml" /&gt;
+      &lt;/packages&gt;
+      --&gt;
+    &lt;classes&gt;
+      &lt;class name="com.ibm.jbatch.tck.tests.jslxml.ExecutionTests"&gt;
+        &lt;methods&gt;
+          &lt;include name="testInvokeJobUsingTCCL" /&gt;
+        &lt;/methods&gt;
+    &lt;/class&gt;
+   &lt;/classes&gt;
+        &lt;/test&gt;
+&lt;/suite&gt;
+
