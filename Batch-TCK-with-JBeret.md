@@ -70,3 +70,5 @@ To disable debugging:
 <pre>
 setenv DEBUG_OPTIONS
 </pre>
+
+7, To report TCK bug or issues, send to JSR 352 public mailing list, or enter a bug in jbatch project issue tracking.
