@@ -13,6 +13,7 @@ Batch TCK defines TCK SPI to allow TCK users to customize how a batch implementa
 3, To run the TCK
 
 cd tck.install.dir
+
 ant
 
 4, Test results and report are stored under tck.install.dir/results.  The previous results will be overwritten by the next test run.  So you may want to back up certain test results.  To view it in browser:
