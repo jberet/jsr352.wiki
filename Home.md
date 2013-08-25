@@ -25,14 +25,16 @@ The following high-level features and components are implemented:
 * unit tests and end-to-end test apps
 * batch api spec project (https://github.com/jboss/jboss-batch-api_spec)
 
+* replaced jaxb with stax
+* replaced scanotation with CDI
+* created spi to abstract out environment-dependent services (transaction, concurrency, batch configuration, etc)
+
 
 High-level TODO:
 ----------------
 * Run CTS batch tests
-* use Stax instead of jaxb for xml binding
-* integrtate with CDI
-* create SPI to abstract out environment-dependent services
 * integrate into WildFly
+* implement JBeret SPI for Java EE as part of wildfly/batch module
 
 ===================
 Tentative schedule:
