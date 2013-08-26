@@ -2,10 +2,10 @@
 * https://github.com/chengfang/wildfly/tree/WFLY-508-WFLY-1680
 * https://github.com/wildfly/wildfly/pull/4812
 
-### Based on feedback and reviews from the initial integration attemp, the following changes and features are needed in project JBeret:
-* replace jaxb with stax parsing code and associated object model.
+### Based on feedback and reviews from the initial integration attemp, the following changes and features were added in project JBeret:
+* replaced jaxb with stax parsing code and associated object model.
 * replaced the use of scanotation with CDI.
-* create a set of SPI to abstract out environment-dependent services (e.g., transaction, concurrency, classloader, batch configuration, etc)
+* created a set of SPI to abstract out environment-dependent services (e.g., transaction, concurrency, classloader, batch configuration, etc)
 
 ### Things to fix in the next integration:
 * package names have changed, added or removed in JBeret, so need to update jberet package names in wildfly/build/pom.xml
