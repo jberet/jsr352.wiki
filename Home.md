@@ -27,7 +27,7 @@ The following high-level features and components are implemented:
 * replaced jaxb with stax
 * replaced scanotation with CDI
 * created spi to abstract out environment-dependent services (transaction, concurrency, batch configuration, etc).
-* Batch standalone TCK tests all passed with above features and changes.
+* Batch standalone TCK tests all passed with above features and changes (2013-08-25)
 
 High-level TODO:
 ----------------
