@@ -1,6 +1,6 @@
 Initial WildFly integration branch and pull request (not merged):
-https://github.com/chengfang/wildfly/tree/WFLY-508-WFLY-1680
-https://github.com/wildfly/wildfly/pull/4812
+* https://github.com/chengfang/wildfly/tree/WFLY-508-WFLY-1680
+* https://github.com/wildfly/wildfly/pull/4812
 
 Based on feedback and reviews from the initial integration attemp, the following changes and features are needed in project JBeret:
 * replace jaxb with stax parsing code and associated object model.
@@ -17,6 +17,6 @@ Bugs and Issues:
 * Umbrella issue for batch integration: https://issues.jboss.org/browse/WFLY-508
 * Track issue for running CTS batch tests: https://issues.jboss.org/browse/WFLY-1588
 * CTS batch tests bugs against Oracle:
-** CTS-114 (Batch API test archives include beans.xml inferring a dependency on CDI not required by the Specification)
-** CTS-115 (Batch TCK test archives include default TCK SPI implementation preventing us to use our own)
-** CTS-116 (JDBC resource reference not declared in Batch test archives which is not portable)
+    * CTS-114 (Batch API test archives include beans.xml inferring a dependency on CDI not required by the Specification)
+    * CTS-115 (Batch TCK test archives include default TCK SPI implementation preventing us to use our own)
+    * CTS-116 (JDBC resource reference not declared in Batch test archives which is not portable)
