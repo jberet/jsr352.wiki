@@ -12,10 +12,11 @@
 * remove scanotation dependency from wildfly/pom.xml, wildfly/batch, wildfly/build, wildfly/build/src/main/resources
 * transitive dependencies of jberet-core have been declared as optional in project jberet, so no need to exclude them in wildfly/pom.xml
 * implement SPI (jberet-core/src/main/java/org/jberet/spi) for Java EE environment.  The Java SE impls are in jberet-se/src/main/java/org/jberet/se and jberet-se/src/main/resources/META-INF/services/org.jberet.spi.BatchEnvironment
+* run CTS batch tests (src/com/ibm/jbatch/tck/tests). During first batch integration, we have run majority of these tests and many related issues already been addressed.
 
 ### Bugs and Issues:
 * Umbrella issue for batch integration: https://issues.jboss.org/browse/WFLY-508
-* Track issue for running CTS batch tests: https://issues.jboss.org/browse/WFLY-1588
+* The tracking issue for running CTS batch tests: https://issues.jboss.org/browse/WFLY-1588
 * CTS batch tests bugs against Oracle:
     * CTS-114 (Batch API test archives include beans.xml inferring a dependency on CDI not required by the Specification)
     * CTS-115 (Batch TCK test archives include default TCK SPI implementation preventing us to use our own)
