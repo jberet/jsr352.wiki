@@ -24,11 +24,10 @@ The following high-level features and components are implemented:
 * initial support for listener invocations
 * unit tests and end-to-end test apps
 * batch api spec project (https://github.com/jboss/jboss-batch-api_spec)
-
 * replaced jaxb with stax
 * replaced scanotation with CDI
-* created spi to abstract out environment-dependent services (transaction, concurrency, batch configuration, etc)
-
+* created spi to abstract out environment-dependent services (transaction, concurrency, batch configuration, etc).
+* Batch standalone TCK tests all passed with above features and changes.
 
 High-level TODO:
 ----------------
