@@ -16,6 +16,7 @@
 * implement SPI (jberet-core/src/main/java/org/jberet/spi) for Java EE environment.  The Java SE impls are in jberet-se/src/main/java/org/jberet/se and jberet-se/src/main/resources/META-INF/services/org.jberet.spi.BatchEnvironment
 * run CTS batch tests (src/com/ibm/jbatch/tck/tests). During first batch integration, we have run majority of these tests and many related issues already been addressed.
 * upon undeployment, we may need to remove jobs added by the current application, so any subsequent redeploy can add the same job (may be modified but likely the same job id). Jobs are started and added to job repository at application runtime (not deployment time), so need to remember jobs added by the current application somehow (probably add a method to BatchEnvironment interface).
+* need to have a mechanism to pass the batch configuration in subsystem xml snippet to batch container.  In previous integration, the batch container runs with default configuration.
 
 ### Bugs and Issues:
 * Umbrella issue for batch integration: https://issues.jboss.org/browse/WFLY-508
