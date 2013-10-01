@@ -23,3 +23,27 @@ ant runclient -Dtest=testInvokeJobWithOnePartitionedStepExitStatus_from_web -Dte
 (in current test directory)
 ant undeploy
 </pre>
+
+### transaction propagation
+While running certain jslxml/ tests (ParallelExecutionTests.java) in ejb vehicle, I see transaction-related failures:
+<pre>
+java.lang.IllegalStateException: BaseTransaction.checkTransactionState - ARJUNA016051: thread is already associated with a transaction!
+
+[com.arjuna.ats.internal.jta.transaction.arjunacore.BaseTransaction.checkTransactionState(BaseTransaction.java:266),
+com.arjuna.ats.internal.jta.transaction.arjunacore.BaseTransaction.begin(BaseTransaction.java:68),
+com.arjuna.ats.jbossatx.BaseTransactionManagerDelegate.begin(BaseTransactionManagerDelegate.java:65),
+org.jboss.tm.usertx.client.ServerVMClientUserTransaction.begin(ServerVMClientUserTransaction.java:147),
+org.jberet.runtime.runner.StepExecutionRunner.beginPartition(StepExecutionRunner.java:287),
+org.jberet.runtime.runner.StepExecutionRunner.runBatchletOrChunk(StepExecutionRunner.java:189),
+org.jberet.runtime.runner.StepExecutionRunner.run(StepExecutionRunner.java:134),
+org.jberet.runtime.runner.CompositeExecutionRunner.runStep(CompositeExecutionRunner.java:161),
+org.jberet.runtime.runner.CompositeExecutionRunner.runFromHeadOrRestartPoint(CompositeExecutionRunner.java:87),
+org.jberet.runtime.runner.JobExecutionRunner.run(JobExecutionRunner.java:58),
+java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:471),
+java.util.concurrent.FutureTask.run(FutureTask.java:262),
+java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145),
+java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:615),
+java.lang.Thread.run(Thread.java:724),org.jboss.threads.JBossThread.run(JBossThread.java:122)]
+</pre>
+
+This could be caused by the EJB CMT being propagated to batch threads.  Need to check if we need to isolate batch threads from any existing transacton context. This issue may be more evident in ee/ test directory, which specifically test transactions.
