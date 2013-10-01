@@ -1,15 +1,10 @@
 ### How to debug cts batch tests in WildFly
-0. The general guide for running tck7 (cts7) with WildFly: https://community.jboss.org/wiki/TCK7Guide
-1. Enable debug in $JBOSS_HOME/standalone.conf by uncommenting the following line and changing suspend to yes:
-<pre>
-# Sample JPDA settings for remote socket debugging
-JAVA_OPTS="$JAVA_OPTS -agentlib:jdwp=transport=dt_socket,address=8787,server=y,suspend=y"
-</pre>
+1. The general guide for running tck7 (cts7) with WildFly: https://community.jboss.org/wiki/TCK7Guide
 
-2. start WildFly:
+2. start WildFly in debug mode on port (e.g., 8787, the default one in standalone.conf):
 <pre>
 cd $JBOSS_HOME/bin
-./standalone.sh
+./standalone.sh --debug 8787
 </pre>
 
 3. attach debugger to address 8787 in IDE
