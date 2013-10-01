@@ -22,3 +22,9 @@ cd /Users/cfang/dev/jboss-tck/tck7/trunk/src/com/ibm/jbatch/tck/tests/jslxml
 ant runclient -Dtest=testInvokeJobWithOnePartitionedStepExitStatus_from_web -Dtest.client=ParallExecutionTests.java
 </pre>
 -Dtest.client sysprop tells cts harness in which test class to find the test method.  The default value is Client.java.  Since this test directory uses non-default test class names, so you need to specify -Dtest.client sysprop.
+
+6. to undeploy any test apps that may be left deployed on WildFly server after terminating the test run with Ctrl-C:
+<pre>
+(in current test directory)
+ant undeploy
+</pre>
