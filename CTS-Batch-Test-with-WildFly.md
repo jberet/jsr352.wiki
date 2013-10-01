@@ -11,10 +11,10 @@ cd $JBOSS_HOME/bin
 
 4. set breakpoints in cts test classes.  CTS batch tests are vehicle tests, which means test code is packaged, deployed and executed in appserver.  So breakpoints in test code will show up in WildFly debug sessions.
 
-4.1 ejb vehicle
-4.2 web vehicle
-4.2.1 servlet vehicle
-4.2.1 jsp vehicle
+* ejb vehicle
+* web vehicle
+** servlet vehicle
+** jsp vehicle
 
 5. run individual test that you want to debug, e.g.,:
 <pre>
