@@ -30,14 +30,14 @@ mkdir -p $HOME/tmp/batch-tck-spi-impl-classes/WEB-INF/classes
 cd $HOME/tmp/batch-tck-spi-impl-classes/WEB-INF/classes
 jar xvf $HOME/.m2/repository/org/jberet/tck-porting-impl/1.0.0.Beta1-SNAPSHOT/tck-porting-impl-1.0.0.Beta1-SNAPSHOT.jar
 /bin/rm -rf META-INF/MANIFEST.MF META-INF/INDEX.LIST META-INF/maven/
-
+## update ejb jar and ejb client jar
 cd $HOME/tmp/batch-tck-spi-impl-classes/WEB-INF/classes
 jar uvf $TS_HOME/dist/com/ibm/jbatch/tck/tests/jslxml/jslxml_ejb_vehicle_client.jar META-INF org
 jar uvf $TS_HOME/dist/com/ibm/jbatch/tck/tests/jslxml/jslxml_ejb_vehicle_ejb.jar META-INF org
-
+## update war file
 cd $HOME/tmp/batch-tck-spi-impl-classes/
 jar uvf $TS_HOME/dist/com/ibm/jbatch/tck/tests/jslxml/jslxml_web_vehicle_web.war WEB-INF
-
+## update ear files
 cd $TS_HOME/dist/com/ibm/jbatch/tck/tests/jslxml/
 jar uvf jslxml_ejb_vehicle.ear jslxml_ejb_vehicle_ejb.jar jslxml_ejb_vehicle_client.jar
 jar uvf jslxml_web_vehicle.ear jslxml_web_vehicle_web.war 
