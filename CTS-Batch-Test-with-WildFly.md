@@ -24,6 +24,25 @@ ant runclient -Dtest=testInvokeJobWithOnePartitionedStepExitStatus_from_web -Dte
 ant undeploy
 </pre>
 
+7. optionally, use jberet tck-porting-impl in lieu of the RI tck porting impl packaged inside test jar, war and ear files, for better error messages and performance.  You will need to add jberet tck-porting-impl classes to test archives, and also overwrite META-INF/services/com.ibm.jbatch.tck.spi.JobExecutionWaiterFactory.
+<pre>
+mkdir -p $HOME/tmp/batch-tck-spi-impl-classes/WEB-INF/classes
+cd $HOME/tmp/batch-tck-spi-impl-classes/WEB-INF/classes
+jar xvf $HOME/.m2/repository/org/jberet/tck-porting-impl/1.0.0.Beta1-SNAPSHOT/tck-porting-impl-1.0.0.Beta1-SNAPSHOT.jar
+/bin/rm -rf META-INF/MANIFEST.MF META-INF/INDEX.LIST META-INF/maven/
+
+cd $HOME/tmp/batch-tck-spi-impl-classes/WEB-INF/classes
+jar uvf $TS_HOME/dist/com/ibm/jbatch/tck/tests/jslxml/jslxml_ejb_vehicle_client.jar META-INF org
+jar uvf $TS_HOME/dist/com/ibm/jbatch/tck/tests/jslxml/jslxml_ejb_vehicle_ejb.jar META-INF org
+
+cd $HOME/tmp/batch-tck-spi-impl-classes/
+jar uvf $TS_HOME/dist/com/ibm/jbatch/tck/tests/jslxml/jslxml_web_vehicle_web.war WEB-INF
+
+cd $TS_HOME/dist/com/ibm/jbatch/tck/tests/jslxml/
+jar uvf jslxml_ejb_vehicle.ear jslxml_ejb_vehicle_ejb.jar jslxml_ejb_vehicle_client.jar
+jar uvf jslxml_web_vehicle.ear jslxml_web_vehicle_web.war 
+</pre>
+
 ### transaction propagation
 While running certain jslxml/ tests (ParallelExecutionTests.java) in ejb vehicle, I see transaction-related failures:
 <pre>
