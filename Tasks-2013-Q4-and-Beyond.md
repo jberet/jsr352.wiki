@@ -8,5 +8,10 @@
 
 5. impl WildFly-specific mechanism for submitting a job xml administratively.  For instance, deposit job xml files to a known server directory, which will be picked up by batch runtime.  Or add a CLI command to provide job xml (not submit the job).  Or do the same in WildFly admin console.
 
-6. look into  built-in ItemReader and ItemWriter classes in spring batch (the version that implements JSR 352), and see if they can be reused with jberet.  Or do we need to create our own built-in ItemReader and ItemWriter classes like JdbcItemReader, JdbcItemWriter, FlatFileItemReader, FlatFileItemWriter, etc.
+6. look into  built-in ItemReader and ItemWriter classes in spring batch (the version that implements JSR 352), and see if they can be reused with jberet.  Or do we need to create our own built-in ItemReader and ItemWriter classes like JdbcItemReader, JdbcItemWriter, FlatFileItemReader, FlatFileItemWriter, SpreadSheetItemReader, SpreadSheetItemWriter, etc
 
+7. work with jdf team on quick start app demonstrating batch features in WildFly
+
+8. work with docs team on admin guide and dev guid concerning batch features
+
+9. 
