@@ -14,4 +14,6 @@
 
 8. work with docs team on admin guide and dev guid concerning batch features
 
-9. 
+9. support OSGi? Anything else needed other than making jberet-* jars OSGi bundles?
+
+10. impl any new features and clarifications mandated in batch spec 1.0 maitenance release. 
