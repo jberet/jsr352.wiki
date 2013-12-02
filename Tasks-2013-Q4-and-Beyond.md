@@ -1,3 +1,5 @@
+0. Some tasks are tracked in JIRA https://issues.jboss.org/browse/JBERET
+
 1. jdbc job repository impl, work in progress, should replace the current in-memory job repository as the default job repository.
 
 2. add custom CLI operations to WildFly batch to query job repository, such as list-batch-jobs, list-batch-job-instances, list-batch-job-executions, list-batch-step-executions, etc
