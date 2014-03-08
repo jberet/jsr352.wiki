@@ -6,6 +6,8 @@
 
 * Support JSL inheritance. This feature was deferred to batch spec 1.1 but we should start exploring it [JBERET-53](https://issues.jboss.org/browse/JBERET-53)
 
+* Support per-application batch configuration for application to override WildFly batch subsystem configurations via jboss-all.xml
+
 * (done) jdbc job repository impl, should replace the current in-memory job repository as the default job repository.
 
 * add custom CLI operations to WildFly batch to query job repository, such as list-batch-jobs, list-batch-job-instances, list-batch-job-executions, list-batch-step-executions, etc
