@@ -1,5 +1,9 @@
 * Some tasks are tracked in JIRA https://issues.jboss.org/browse/JBERET
 
+* Implement jpa batch job repository [JBERET-17](https://issues.jboss.org/browse/JBERET-17)
+
+* Implement MongoDB batch job repository [JBERET-46](https://issues.jboss.org/browse/JBERET-46)
+
 * (done) jdbc job repository impl, should replace the current in-memory job repository as the default job repository.
 
 * add custom CLI operations to WildFly batch to query job repository, such as list-batch-jobs, list-batch-job-instances, list-batch-job-executions, list-batch-step-executions, etc
