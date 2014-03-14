@@ -6,7 +6,7 @@
 
 * Support JSL inheritance. This feature was deferred to batch spec 1.1 but we should start exploring it [JBERET-53](https://issues.jboss.org/browse/JBERET-53)
 
-* Better integration with [Apache Camel](https://camel.apache.org/) and [JBoss Fuse](http://www.jboss.org/products/fuse) [JBERET-56](https://issues.jboss.org/browse/JBERET-56) 
+* Better integration with [Apache Camel](https://camel.apache.org/) and [JBoss Fuse](http://www.jboss.org/products/fuse). See [JBERET-56](https://issues.jboss.org/browse/JBERET-56) 
 
 * Support per-application batch configuration for application to override WildFly batch subsystem configurations via jboss-all.xml
 
