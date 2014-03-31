@@ -2,9 +2,11 @@
 
 * Implement jpa batch job repository [JBERET-17](https://issues.jboss.org/browse/JBERET-17)
 
-* Implement MongoDB batch job repository [JBERET-46](https://issues.jboss.org/browse/JBERET-46)
+* (done) Implement MongoDB batch job repository [JBERET-46](https://issues.jboss.org/browse/JBERET-46)
 
-* Support JSL inheritance. This feature was deferred to batch spec 1.1 but we should start exploring it [JBERET-53](https://issues.jboss.org/browse/JBERET-53)
+* (done) Support JSL inheritance. This feature was deferred to batch spec 1.1 but we should start exploring it [JBERET-53](https://issues.jboss.org/browse/JBERET-53)
+
+* Infinispan integration related tasks [Implement infinispan or JDG batch job repository](https://issues.jboss.org/browse/JBERET-51), [Implement infinispan or JDG batch ItemReader](https://issues.jboss.org/browse/JBERET-50), [Implement infinispan or JDG batch ItemWriter](https://issues.jboss.org/browse/JBERET-49)
 
 * Better integration with [Apache Camel](https://camel.apache.org/) and [JBoss Fuse](http://www.jboss.org/products/fuse). See [JBERET-56](https://issues.jboss.org/browse/JBERET-56) 
 
