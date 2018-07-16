@@ -1,11 +1,13 @@
 
-====== goals:
+====== 
+goals:
 
     spec compliant, portable batching implementation for Java SE and EE, and are also pluggable into other Java EE 7 compliant application servers.
 
     certain QoS features for EE environment (integration with admin console, cli for easy management of batch jobs)
 
-=============== Current Status:
+=============== 
+Current Status:
 The following high-level features and components are implemented:
 
     parse and load job.xml and batch.xml
@@ -33,7 +35,8 @@ High-level TODO:
     integrate into WildFly
     implement JBeret SPI for Java EE as part of wildfly/batch module
 
-=================== Tentative schedule:
+=================== 
+Tentative schedule:
 
 EE 7 is currently scheduled to release in 2013 Q2 (can be as late as 2013-06-30). AS 8 schedule is TBD. The following is just a rough estimate, and the actual schedule will change depending on the JSR 352 spec status, implementation progress, and any changes in EE and AS 8 schedules.
 Milestones 	Dates 	Focus 	Deliverable
