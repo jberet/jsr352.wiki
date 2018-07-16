@@ -12,13 +12,29 @@ We believe this reorganization will make various JBeret-related modules more mod
 
 For more details, see [JBERET-382 Split the current single repo into several separate modules ](https://issues.jboss.org/browse/JBERET-382).
 
+#### Reduce jberet-distribution
+
+As a lateral to repo re-organization, the content of jberet distribution zip file will also change, to reduce the number of jar files packaged in jberet distribution zip.
+
+Over the past few years, we've been releasing jberet-distribution-<version>.zip that includes jberet-core, jberet-se, jberet-support, and their transitive dependencies.  The intent was to enable batch developers to write and run common batch tasks with JBeret right out of the box.  However, we've also found that there is no one size fit all requirements so we ended up having too many unrelated jar files packaged in jberet distribution zip.  It may be a better option to keep jberet distribution zip to a workable minimum, and developers can then choose to add whatever is needed in their batch  application development.  This should result in a more modular structure.
+
+Therefore, in jberet/jsr350 repo master branch, we've modified jberet-distribution module to include only jberet-core, jberet-se, and their dependency libraries.  The following is the list of included jars:
+
 #### Upgrade of Opensource License
 
 Eclipse released a new 2.0 version of EPL, and deprecated EPL-1.0 in August 2017.   We plan to upgrade all JBeret projects to have the new EPL-2.0 license.  For details, see [JBERET-435 Upgrade project license from EPL-1.0 to EPL-2.0](https://issues.jboss.org/browse/JBERET-435)
 
 ### Better Modular Runtime Support
 
+#### Re-organizing jberet-support module
+
+#### Extracting jberet-api out of jberet-core
+
+Current jberet-core module includes both JBeret implementation classes and JBeret API classes.  The latter may be referenced by batch applications whereas the former is typically not directly exposed to applications.  So it is desirable to separate them into separate modules.  For details, see [JBERET-236 Move public API's out of jberet-core into a public jberet-api module](https://issues.jboss.org/browse/JBERET-236)
+
 ### Improved Quality and Stability
+
+As we continue receiving customer bug report and user feedback, we strive to resolve these issues in a timely manner and incorporate them into appropriate releases.
 
 ### OpenShift Integration
 
