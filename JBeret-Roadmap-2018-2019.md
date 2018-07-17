@@ -1,5 +1,3 @@
-# JBeret Roadmap 2018 - 2019
-
 ## Development Themes and Tasks
 
 ### Better Modular Development Experience
