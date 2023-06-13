@@ -1,6 +1,6 @@
 Instructions for releasing a new version of `jberet-core, jberet-se and jberet-parent`:
 
-* Prepare and perform the artifact deployment in local repo:
+### Prepare and perform the artifact deployment in local repo:
 ```shell
 cd jsr352
 
@@ -17,7 +17,7 @@ git push upstream main $VERSION    # Note: the branch name may be different than
 
 mvn install deploy -Prelease -pl jberet-core,jberet-se,. --also-make
 ```
-* Login to [JBoss Nexus](https://repository.jboss.org/nexus/) to verify and publish the release
+### Login to [JBoss Nexus](https://repository.jboss.org/nexus/) to verify and publish the release
   - Navigate to `Staging Repositories`
   - Find the newly created `jberet` staging repository
   - Verify the content
@@ -25,19 +25,19 @@ mvn install deploy -Prelease -pl jberet-core,jberet-se,. --also-make
   - Refresh the list of staging repositories
   - Release the staging repository
 
-* Record the release in github
+### Record the release in github
   - Navigate to [jberet/jsr352 github tags](https://github.com/jberet/jsr352/tags)
   - Select the current release tag
   - Click `Create release from tag`
   - Create the release notes, with the option of announcing the release in [Discussions](https://github.com/orgs/jberet/discussions)
 
-* Record the release in JIRA
+### Record the release in JIRA
   - Navigate to [JBeret JIRA](https://issues.redhat.com/issues/?jql=project%20%3D%20JBERET%20ORDER%20BY%20key%20DESC)
   - Go to `Releases` page
   - Edit the new release as released, and make sure all JIRA issues fixed in this release have the correct `Fixed in release` value
   - Add a new release for the next development iteration
  
-* Prepare for the next development iteration
+### Prepare for the next development iteration
 ```shell
 mvn versions:set -DnewVersion=<NEXT_VERSION, e.g., 1.0.1.Final-SNAPSHOT> -DgenerateBackupPoms=false
 git add .
