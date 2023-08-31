@@ -11,9 +11,17 @@ export VERSION=<NEW_VERSION, e.g., 1.0.0.Final>
 mvn versions:set -DnewVersion=$VERSION -DgenerateBackupPoms=false
 
 git add .
+
 git commit -m 'Prep $VERSION release'
+# Note: to sign the commit, run git command with -S or --gpg-sign option
+git commit -S -m 'Prep $VERSION release'
+
 git tag -a -m $VERSION $VERSION
+# Note: to sign the tag, run git command with -s or --sign option
+git tag -s -m $VERSION $VERSION
+
 mvn clean install
+
 git push upstream main $VERSION    # Note: the branch name may be different than main
 
 mvn install deploy -Prelease -pl jberet-core,jberet-se,. --also-make
