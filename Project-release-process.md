@@ -1,6 +1,7 @@
 Instructions for releasing a new version of `jberet-core, jberet-se and jberet-parent`:
 
 ### Prepare and perform the artifact deployment in local repo:
+For instructions to setup `gpg` signing, see [this wiki article](https://github.com/jberet/jsr352/wiki/Set-up-GPG-signing-of-commits-and-tags).
 ```shell
 cd jsr352
 
