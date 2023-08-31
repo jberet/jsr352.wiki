@@ -78,4 +78,5 @@ In general, a good tool should be able to pick up configured keys from the syste
 
 ### References 
 [Generating a new GPG key - GitHub Docs](https://docs.github.com/en/authentication/managing-commit-signature-verification/generating-a-new-gpg-key)
+
 [GnuPG](https://gnupg.org/)
