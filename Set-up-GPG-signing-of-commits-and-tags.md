@@ -52,7 +52,7 @@ gpg --armor --export <key-id>
 ```
 
 ### set display for `pgp`
-This is needed to avoid errors like `gpg: signing failed: Inappropriate ioctl for device`
+This is needed to avoid errors like `gpg: signing failed: Inappropriate ioctl for device`. You may want to add this line to your shell startup script like `$HOME/.bashrc`
 ```
 export GPG_TTY=`tty`
 ```
@@ -65,7 +65,7 @@ brew install pinentry-mac
 pinentry-program /usr/local/bin/pinentry-mac
 ```
 
-### change key pin
+### change key pin, if need to
 ```
 gpg --edit-key <keyid>
 > passwd
